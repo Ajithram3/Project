@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly Trip - Your Dream Vacation Awaits</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body >
+    <!-- Header -->
+    <header class="main">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Fly Trip</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../login.html">LogIn/Register</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="display-4">Discover Your Next Adventure</h1>
+            <p class="lead">Book unforgettable holidays with Fly Trip</p>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Where do you want to go...">
+                        <button class="btn btn-primary">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fade-in" style="color: white;">Featured Destinations</h2>
+            <div id="destinationCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../bali.jpg" height="600" width="800" class="d-block w-100" alt="Bali">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Bali, Indonesia</h5>
+                            <p>Relax on stunning beaches and explore vibrant culture.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="../switchland.jpg" class="d-block w-100" alt="Switzerland">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Switzerland</h5>
+                            <p>The city of love awaits with iconic landmarks.</p>
+
+                        </div>
+
+                </div>
+
+                    <div class="carousel-item">
+                        <img src="../paris.jpg" class="d-block w-100" alt="Paris">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Paris</h5>
+                            <p>The city of love awaits with iconic landmarks.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../tokyo.jpg" class="d-block w-100" alt="Tokyo">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Tokyo, Japan</h5>
+                            <p>Experience the blend of tradition and modernity.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="../Thailand.jpg" class="d-block w-100" alt="Thailand">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Thailand</h5>
+                            <p>Island adventures and delicious cuisine.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#destinationCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#destinationCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages -->
+    <section id="packages" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: white;">Popular Holiday Packages</h2>
+            <div class="row">
+                <!-- Bali Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../bali.jpg" class="card-img-top" alt="Bali">
+                        <div class="card-body">
+                            <h5 class="card-title">Bali Paradise</h5>
+                            <p class="card-text">Relax on pristine beaches and explore ancient temples.</p>
+                            <p class="text-muted">7 Days / 6 Nights | From $1200</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Paris">
+                        <div class="card-body">
+                            <h5 class="card-title">Paris Romance</h5>
+                            <p class="card-text">Experience the city of love with Eiffel Tower views.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1500</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thailand Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../Thailand.jpg" class="card-img-top" alt="Thailand">
+                        <div class="card-body">
+                            <h5 class="card-title">Thailand Adventure</h5>
+                            <p class="card-text">Island hopping and cultural experiences await.</p>
+                            <p class="text-muted">10 Days / 9 Nights | From $1800</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tokyo Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../tokyo.jpg" class="card-img-top" alt="Tokyo">
+                        <div class="card-body">
+                            <h5 class="card-title">Tokyo Explorer</h5>
+                            <p class="card-text">Blend of tradition and modernity in Japan's capital.</p>
+                            <p class="text-muted">6 Days / 5 Nights | From $1600</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Switzerland Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../switchland.jpg" class="card-img-top" alt="Switzerland">
+                        <div class="card-body">
+                            <h5 class="card-title">Swiss Alps</h5>
+                            <p class="card-text">Stunning mountains, lakes, and chocolate delights.</p>
+                            <p class="text-muted">8 Days / 7 Nights | From $2200</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maldives Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../bali.jpg" class="card-img-top" alt="Maldives">
+                        <div class="card-body">
+                            <h5 class="card-title">Maldives Bliss</h5>
+                            <p class="card-text">Overwater bungalows and crystal-clear waters.</p>
+                            <p class="text-muted">7 Days / 6 Nights | From $2500</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dubai Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Luxury</h5>
+                            <p class="card-text">Skyscrapers, desert safaris, and shopping paradise.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1900</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Dubai Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Luxury</h5>
+                            <p class="card-text">Skyscrapers, desert safaris, and shopping paradise.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1900</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Dubai Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Luxury</h5>
+                            <p class="card-text">Skyscrapers, desert safaris, and shopping paradise.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1900</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Dubai Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Luxury</h5>
+                            <p class="card-text">Skyscrapers, desert safaris, and shopping paradise.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1900</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Dubai Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../paris.jpg" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Luxury</h5>
+                            <p class="card-text">Skyscrapers, desert safaris, and shopping paradise.</p>
+                            <p class="text-muted">5 Days / 4 Nights | From $1900</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+
+
+                <!-- New York Package -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card package-card">
+                        <img src="../tokyo.jpg" class="card-img-top" alt="New York">
+                        <div class="card-body">
+                            <h5 class="card-title">New York City</h5>
+                            <p class="card-text">The city that never sleeps - Broadway and landmarks.</p>
+                            <p class="text-muted">6 Days / 5 Nights | From $2100</p>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="bg-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2>About Fly Trip</h2>
+                    <p>We specialize in creating unforgettable travel experiences. From exotic destinations to cultural immersions, we make your dreams come true.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="../travel.jpg" class="img-fluid" alt="Travel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Customer Reviews</h2>
+            <div class="row">
+                <!-- Review Card 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card review-card p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Doe" class="rounded-circle me-3" width="60" height="60">
+                            <div>
+                                <h5 class="mb-0">Jane Doe</h5>
+                                <div class="star-rating text-warning">
+                                    &#9733;&#9733;&#9733;&#9733;&#9734;
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Amazing experience! The Bali package was everything I hoped for and more. Highly recommend Fly Trip."</p>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card review-card p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith" class="rounded-circle me-3" width="60" height="60">
+                            <div>
+                                <h5 class="mb-0">John Smith</h5>
+                                <div class="star-rating text-warning">
+                                    &#9733;&#9733;&#9733;&#9733;&#9733;
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Excellent service and beautiful destinations. The Paris trip was unforgettable."</p>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card review-card p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Clark" class="rounded-circle me-3" width="60" height="60">
+                            <div>
+                                <h5 class="mb-0">Emily Clark</h5>
+                                <div class="star-rating text-warning">
+                                    &#9733;&#9733;&#9733;&#9733;&#9733;
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Thailand was a dream come true. Great organization and wonderful guides."</p>
+                    </div>
+                </div>
+
+                <!-- Review Card 4 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card review-card p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Lee" class="rounded-circle me-3" width="60" height="60">
+                            <div>
+                                <h5 class="mb-0">Michael Lee</h5>
+                                <div class="star-rating text-warning">
+                                    &#9733;&#9733;&#9733;&#9733;&#9734;
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Great value for money and fantastic destinations. Will book again!"</p>
+                    </div>
+                </div>
+
+                <!-- Review Card 5 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card review-card p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Sophia Turner" class="rounded-circle me-3" width="60" height="60">
+                            <div>
+                                <h5 class="mb-0">Sophia Turner</h5>
+                                <div class="star-rating text-warning">
+                                    &#9733;&#9733;&#9733;&#9733;&#9733;
+                                </div>
+                            </div>
+                        </div>
+                        <p>"The Tokyo trip was perfectly planned and executed. Highly recommend Fly Trip."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4" style="color: white;">Follow Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6 text-center" style="display: flex;">
+                    <a href="#" class="btn btn-primary m-2"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="#" class="btn btn-primary m-2"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#" class="btn btn-primary m-2"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="#" class="btn btn-primary m-2"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2023 Fly Trip. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
